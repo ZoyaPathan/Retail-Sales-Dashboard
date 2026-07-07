@@ -58,3 +58,13 @@ Gold
 ↓
 
 Dashboard
+
+## Deployed Project 
+
+https://zoyapathan-retail-sales-dashboard-dashboardapp-ugulln.streamlit.app/
+
+## Authors
+
+Zoya Pathan
+Uttam Gupta 
+
