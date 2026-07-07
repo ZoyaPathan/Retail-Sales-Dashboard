@@ -65,6 +65,6 @@ https://zoyapathan-retail-sales-dashboard-dashboardapp-ugulln.streamlit.app/
 
 ## Authors
 
-Zoya Pathan
+Zoya Pathan,
 Uttam Gupta 
 
